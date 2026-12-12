@@ -116,7 +116,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate, ObservableObject {
         }
 
         let group = DispatchGroup()
-        let resultQueue = DispatchQueue(label: "io.heckel.ntfy.background-poll-result")
+        let resultQueue = DispatchQueue(label: "net.hostany.ntfy.background-poll-result")
         var didReceiveNewData = false
         subscriptions.forEach { subscription in
             group.enter()
